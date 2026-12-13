@@ -618,3 +618,12 @@ Read Whitepaper
 https://api.star-history.com/svg?repos=quenne-ai/quenne-llm&type=Date
 
 </div>
+
+## Index
+
+The documents in this repository, in reading order:
+
+1. `1. TECHNICAL  SPECIFICATION`
+2. `2. TECHNICAL IMPLEMENTATION`
+3. `3. WHITEPAPER: QUENNE LLM`
+4. `4. COMPLETE PROJECT PACKAGE`
